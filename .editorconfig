@@ -1,0 +1,33 @@
+# EditorConfig helps you apply common coding standardsthat you can share between editors and IDEs:
+# https://editorconfig.org/
+
+[*]
+# Спрайт 120 - рекомендуемая длина строки для консольных приложений
+max_line_length = 120
+
+[*.md]
+# Markdown файлы с UTF-8 без BOM
+charset = utf-8
+end_of_line = lf
+indent_style = space
+indent_size = 2
+
+[*.{java,properties}]
+# Java и properties файлы с UTF-8 и отступами пробелами
+charset = utf-8
+end_of_line = lf
+indent_style = space
+indent_size = 4
+
+[*.xml]
+# XML файлы (пакет pom.xml) с табами для структуры
+indent_style = tab
+indent_size = 2
+
+[src/main/java/**,src/test/java/**]
+# Java исходный код: UTF-8, пробелы, длина строки 120
+charset = utf-8
+end_of_line = lf
+indent_style = space
+indent_size = 4
+max_line_length = 120
